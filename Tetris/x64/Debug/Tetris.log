@@ -1,0 +1,46 @@
+﻿  Game.cpp
+C:\Users\daniel\Desktop\TetrisGame\Tetris\Game.cpp(249,78): warning C4244: 'argument': conversion from 'T' to 'float', possible loss of data
+C:\Users\daniel\Desktop\TetrisGame\Tetris\Game.cpp(249,78): warning C4244:         with
+C:\Users\daniel\Desktop\TetrisGame\Tetris\Game.cpp(249,78): warning C4244:         [
+C:\Users\daniel\Desktop\TetrisGame\Tetris\Game.cpp(249,78): warning C4244:             T=unsigned int
+C:\Users\daniel\Desktop\TetrisGame\Tetris\Game.cpp(249,78): warning C4244:         ]
+C:\Users\daniel\Desktop\TetrisGame\Tetris\Game.cpp(249,52): warning C4244: 'argument': conversion from 'T' to 'float', possible loss of data
+C:\Users\daniel\Desktop\TetrisGame\Tetris\Game.cpp(249,52): warning C4244:         with
+C:\Users\daniel\Desktop\TetrisGame\Tetris\Game.cpp(249,52): warning C4244:         [
+C:\Users\daniel\Desktop\TetrisGame\Tetris\Game.cpp(249,52): warning C4244:             T=unsigned int
+C:\Users\daniel\Desktop\TetrisGame\Tetris\Game.cpp(249,52): warning C4244:         ]
+C:\Users\daniel\Desktop\TetrisGame\Tetris\Game.cpp(559,47): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+C:\Users\daniel\Desktop\TetrisGame\Tetris\Game.cpp(559,32): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+C:\Users\daniel\Desktop\TetrisGame\Tetris\Game.cpp(588,56): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+C:\Users\daniel\Desktop\TetrisGame\Tetris\Game.cpp(588,37): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+C:\Users\daniel\Desktop\TetrisGame\Tetris\Game.cpp(624,64): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+C:\Users\daniel\Desktop\TetrisGame\Tetris\Game.cpp(624,45): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+C:\Users\daniel\Desktop\TetrisGame\Tetris\Game.cpp(644,38): warning C4244: 'argument': conversion from 'const int' to 'float', possible loss of data
+C:\Users\daniel\Desktop\TetrisGame\Tetris\Game.cpp(644,30): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+C:\Users\daniel\Desktop\TetrisGame\Tetris\Game.cpp(644,24): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+C:\Users\daniel\Desktop\TetrisGame\Tetris\Game.cpp(651,16): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+C:\Users\daniel\Desktop\TetrisGame\Tetris\Game.cpp(670,25): warning C4244: 'initializing': conversion from 'int' to 'float', possible loss of data
+C:\Users\daniel\Desktop\TetrisGame\Tetris\Game.cpp(671,26): warning C4244: 'initializing': conversion from 'int' to 'float', possible loss of data
+C:\Users\daniel\Desktop\TetrisGame\Tetris\Game.cpp(758,85): warning C4244: 'argument': conversion from 'T' to 'float', possible loss of data
+C:\Users\daniel\Desktop\TetrisGame\Tetris\Game.cpp(758,85): warning C4244:         with
+C:\Users\daniel\Desktop\TetrisGame\Tetris\Game.cpp(758,85): warning C4244:         [
+C:\Users\daniel\Desktop\TetrisGame\Tetris\Game.cpp(758,85): warning C4244:             T=unsigned int
+C:\Users\daniel\Desktop\TetrisGame\Tetris\Game.cpp(758,85): warning C4244:         ]
+C:\Users\daniel\Desktop\TetrisGame\Tetris\Game.cpp(758,51): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+C:\Users\daniel\Desktop\TetrisGame\Tetris\Game.cpp(776,91): warning C4244: 'argument': conversion from 'T' to 'float', possible loss of data
+C:\Users\daniel\Desktop\TetrisGame\Tetris\Game.cpp(776,91): warning C4244:         with
+C:\Users\daniel\Desktop\TetrisGame\Tetris\Game.cpp(776,91): warning C4244:         [
+C:\Users\daniel\Desktop\TetrisGame\Tetris\Game.cpp(776,91): warning C4244:             T=unsigned int
+C:\Users\daniel\Desktop\TetrisGame\Tetris\Game.cpp(776,91): warning C4244:         ]
+C:\Users\daniel\Desktop\TetrisGame\Tetris\Game.cpp(776,64): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+C:\Users\daniel\Desktop\TetrisGame\Tetris\Game.cpp(793,94): warning C4244: 'argument': conversion from 'T' to 'float', possible loss of data
+C:\Users\daniel\Desktop\TetrisGame\Tetris\Game.cpp(793,94): warning C4244:         with
+C:\Users\daniel\Desktop\TetrisGame\Tetris\Game.cpp(793,94): warning C4244:         [
+C:\Users\daniel\Desktop\TetrisGame\Tetris\Game.cpp(793,94): warning C4244:             T=unsigned int
+C:\Users\daniel\Desktop\TetrisGame\Tetris\Game.cpp(793,94): warning C4244:         ]
+C:\Users\daniel\Desktop\TetrisGame\Tetris\Game.cpp(793,66): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+  main.cpp
+C:\Users\daniel\Desktop\TetrisGame\Tetris\main.cpp(11,34): warning C4101: 'e': unreferenced local variable
+  Generating Code...
+Tetris\x64\Debug\Menu.obj : warning LNK4042: object specified more than once; extras ignored
+  Tetris.vcxproj -> C:\Users\daniel\Desktop\TetrisGame\Tetris\x64\Debug\Tetris.exe
